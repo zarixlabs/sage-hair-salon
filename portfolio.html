@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio | Sage Hair — Longreach</title>
+  <meta name="description" content="Browse the Sage Hair portfolio — beautiful balayage, colour, cuts, Kérastase treatments, and styling work from our Longreach salon."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="pages.css"/>
+</head>
+<body>
+
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <span class="loader-text">Sage Hair</span>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <header class="nav-header scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="logo.png" alt="Sage Hair Logo" class="nav-logo-img"/>
+        <span class="nav-brand-dark">Sage Hair</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link-dark">Home</a>
+        <a href="about.html" class="nav-link-dark">About</a>
+        <a href="team.html" class="nav-link-dark">Team</a>
+        <a href="portfolio.html" class="nav-link-dark active-link">Portfolio</a>
+        <a href="services.html" class="nav-link-dark">Services</a>
+        <a href="index.html#contact" class="nav-cta-btn">Book Now</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span style="background:var(--charcoal)"></span>
+        <span style="background:var(--charcoal)"></span>
+        <span style="background:var(--charcoal)"></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html" class="mob-link">Home</a>
+      <a href="about.html" class="mob-link">About</a>
+      <a href="team.html" class="mob-link">Team</a>
+      <a href="portfolio.html" class="mob-link">Portfolio</a>
+      <a href="services.html" class="mob-link">Services</a>
+      <a href="index.html#contact" class="mob-link mob-cta">Book Now</a>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <span class="section-label" style="color:var(--gold-light)">Our Work</span>
+      <h1 class="page-hero-title">Portfolio</h1>
+      <p class="page-hero-sub">Transformations, treatments, and artistry — showcasing what we love to do.</p>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO GALLERY -->
+  <section class="portfolio-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Gallery</span>
+        <h2 class="section-title">Our Latest Work</h2>
+        <p class="section-desc">From sun-kissed balayage to glossy colour treatments, every result is a reflection of our dedication to quality.</p>
+      </div>
+
+      <!-- Filter Pills -->
+      <div class="portfolio-filters reveal-up">
+        <button class="pfil-btn active" data-filter="all" id="pfil-all">All</button>
+        <button class="pfil-btn" data-filter="colour" id="pfil-colour">Colour</button>
+        <button class="pfil-btn" data-filter="styling" id="pfil-styling">Styling</button>
+        <button class="pfil-btn" data-filter="treatment" id="pfil-treatment">Treatments</button>
+        <button class="pfil-btn" data-filter="venue" id="pfil-venue">Salon</button>
+      </div>
+
+      <!-- Masonry Grid -->
+      <div class="portfolio-grid" id="portfolioGrid">
+
+        <div class="portfolio-item" data-category="colour">
+          <img src="portfolio-balayage.png" alt="Balayage blonde hair transformation" class="portfolio-img" loading="lazy"/>
+          <div class="portfolio-overlay">
+            <span class="portfolio-label">Balayage</span>
+            <p>Sun-kissed blonde balayage</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="colour">
+          <img src="portfolio-colour.png" alt="Rich brunette colour treatment" class="portfolio-img" loading="lazy"/>
+          <div class="portfolio-overlay">
+            <span class="portfolio-label">Colour</span>
+            <p>Glossy brunette transformation</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="styling">
+          <img src="portfolio-upstyle.png" alt="Elegant bridal upstyle" class="portfolio-img" loading="lazy"/>
+          <div class="portfolio-overlay">
+            <span class="portfolio-label">Upstyle</span>
+            <p>Bridal upstyle &amp; finish</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="treatment">
+          <img src="portfolio-kerastase.png" alt="Kerastase hair treatment" class="portfolio-img" loading="lazy"/>
+          <div class="portfolio-overlay">
+            <span class="portfolio-label">Kérastase Ritual</span>
+            <p>Luxury hair treatment</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="venue">
+          <img src="salon-interior.png" alt="Sage Hair salon interior" class="portfolio-img" loading="lazy"/>
+          <div class="portfolio-overlay">
+            <span class="portfolio-label">Our Salon</span>
+            <p>120A Eagle St, Longreach</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="colour">
+          <img src="https://images.fresha.com/locations/location-profile-images/717647/1935512/f24d4056-f54a-4fac-beec-4dc151047c92.jpg?class=venue-gallery-large&f_width=640" alt="Sage Hair salon" class="portfolio-img" loading="lazy" onerror="this.src='salon-interior.png'"/>
+          <div class="portfolio-overlay">
+            <span class="portfolio-label">Salon</span>
+            <p>Sage Hair Longreach</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="venue">
+          <img src="https://images.fresha.com/locations/location-profile-images/717647/1935513/c9614567-eac0-4419-bba7-43379fba4904.jpg?class=venue-gallery-small&f_width=640" alt="Sage Hair interior" class="portfolio-img" loading="lazy" onerror="this.src='salon-interior.png'"/>
+          <div class="portfolio-overlay">
+            <span class="portfolio-label">Interior</span>
+            <p>Our welcoming space</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="venue">
+          <img src="https://images.fresha.com/locations/location-profile-images/717647/1935514/9cb7fcdc-af00-4de7-b203-d0740278fdfa.jpg?class=venue-gallery-small&f_width=640" alt="Sage Hair styling station" class="portfolio-img" loading="lazy" onerror="this.src='salon-interior.png'"/>
+          <div class="portfolio-overlay">
+            <span class="portfolio-label">Studio</span>
+            <p>Styling stations</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Lightbox -->
+      <div class="lightbox" id="lightbox">
+        <button class="lb-close" id="lbClose">&times;</button>
+        <button class="lb-prev" id="lbPrev">&#8249;</button>
+        <button class="lb-next" id="lbNext">&#8250;</button>
+        <div class="lb-img-wrap">
+          <img src="" alt="" id="lbImg" class="lb-img"/>
+          <div class="lb-caption" id="lbCaption"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-strip">
+    <div class="container cta-strip-inner">
+      <h2>Inspired by what you see?</h2>
+      <p>Let's create your dream look together. Book a consultation today.</p>
+      <a href="index.html#contact" class="btn-primary ripple-btn">Book a Consultation</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="logo.png" alt="Sage Hair" class="footer-logo"/>
+        <p class="footer-tagline">120A Eagle Street, Longreach QLD 4730</p>
+      </div>
+      <div class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="team.html">Team</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="services.html">Services</a>
+        <a href="index.html#contact">Book Now</a>
+      </div>
+      <p class="footer-copy">&copy; 2025 Sage Hair. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Portfolio filter
+    const pfilBtns = document.querySelectorAll('.pfil-btn');
+    const portfolioItems = document.querySelectorAll('.portfolio-item');
+    pfilBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        pfilBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        portfolioItems.forEach((item, i) => {
+          if (filter === 'all' || item.dataset.category === filter) {
+            item.style.display = '';
+            item.style.animationDelay = `${i * 0.06}s`;
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Lightbox
+    const lightbox = document.getElementById('lightbox');
+    const lbImg    = document.getElementById('lbImg');
+    const lbCaption = document.getElementById('lbCaption');
+    const lbClose  = document.getElementById('lbClose');
+    const lbPrev   = document.getElementById('lbPrev');
+    const lbNext   = document.getElementById('lbNext');
+    let currentIndex = 0;
+    let visibleItems = [];
+
+    function openLightbox(index) {
+      visibleItems = [...document.querySelectorAll('.portfolio-item:not(.hidden)')];
+      currentIndex = index;
+      showLbImage(currentIndex);
+      lightbox.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function showLbImage(i) {
+      const item = visibleItems[i];
+      const img = item.querySelector('.portfolio-img');
+      const caption = item.querySelector('.portfolio-label').textContent;
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      lbCaption.textContent = caption;
+    }
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    document.querySelectorAll('.portfolio-item').forEach((item, i) => {
+      item.addEventListener('click', () => {
+        visibleItems = [...document.querySelectorAll('.portfolio-item:not(.hidden)')];
+        const vi = visibleItems.indexOf(item);
+        openLightbox(vi);
+      });
+    });
+    lbClose.addEventListener('click', closeLightbox);
+    lbPrev.addEventListener('click', () => {
+      currentIndex = (currentIndex - 1 + visibleItems.length) % visibleItems.length;
+      showLbImage(currentIndex);
+    });
+    lbNext.addEventListener('click', () => {
+      currentIndex = (currentIndex + 1) % visibleItems.length;
+      showLbImage(currentIndex);
+    });
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', (e) => {
+      if (!lightbox.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') { currentIndex = (currentIndex - 1 + visibleItems.length) % visibleItems.length; showLbImage(currentIndex); }
+      if (e.key === 'ArrowRight') { currentIndex = (currentIndex + 1) % visibleItems.length; showLbImage(currentIndex); }
+    });
+  </script>
+</body>
+</html>

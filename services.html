@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Services & Pricing | Sage Hair — Longreach</title>
+  <meta name="description" content="View the full services and pricing menu for Sage Hair Longreach. Fan faves, haircuts, Kérastase, balayage, colour, blonde packages, and more."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="pages.css"/>
+</head>
+<body>
+
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <span class="loader-text">Sage Hair</span>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <header class="nav-header scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="logo.png" alt="Sage Hair Logo" class="nav-logo-img"/>
+        <span class="nav-brand-dark">Sage Hair</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link-dark">Home</a>
+        <a href="about.html" class="nav-link-dark">About</a>
+        <a href="team.html" class="nav-link-dark">Team</a>
+        <a href="portfolio.html" class="nav-link-dark">Portfolio</a>
+        <a href="services.html" class="nav-link-dark active-link">Services</a>
+        <a href="index.html#contact" class="nav-cta-btn">Book Now</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span style="background:var(--charcoal)"></span>
+        <span style="background:var(--charcoal)"></span>
+        <span style="background:var(--charcoal)"></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html" class="mob-link">Home</a>
+      <a href="about.html" class="mob-link">About</a>
+      <a href="team.html" class="mob-link">Team</a>
+      <a href="portfolio.html" class="mob-link">Portfolio</a>
+      <a href="services.html" class="mob-link">Services</a>
+      <a href="index.html#contact" class="mob-link mob-cta">Book Now</a>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <span class="section-label" style="color:var(--gold-light)">102 Services Available</span>
+      <h1 class="page-hero-title">Services &amp; Pricing</h1>
+      <p class="page-hero-sub">Browse our complete menu. Prices shown are starting rates — your stylist will confirm your personalised quote.</p>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION (same as home) -->
+  <section class="services-section services-page-section" id="services" style="padding-top:80px">
+    <div class="container">
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs" id="filterTabs">
+        <button class="tab-btn active" data-filter="all" id="tab-all">All</button>
+        <button class="tab-btn" data-filter="fan-faves" id="tab-fan-faves">Fan Faves</button>
+        <button class="tab-btn" data-filter="haircuts" id="tab-haircuts">Haircuts</button>
+        <button class="tab-btn" data-filter="kerastase" id="tab-kerastase">Kérastase</button>
+        <button class="tab-btn" data-filter="balayage" id="tab-balayage">Balayage</button>
+        <button class="tab-btn" data-filter="colour" id="tab-colour">Colour</button>
+        <button class="tab-btn" data-filter="blonde" id="tab-blonde">Blonde</button>
+        <button class="tab-btn" data-filter="mens" id="tab-mens">Mens</button>
+        <button class="tab-btn" data-filter="beauty" id="tab-beauty">Beauty</button>
+        <button class="tab-btn" data-filter="kids" id="tab-kids">Kids</button>
+        <button class="tab-btn" data-filter="other" id="tab-other">Other</button>
+      </div>
+
+      <div class="services-grid" id="servicesGrid">
+        <div class="category-block" data-category="fan-faves">
+          <div class="category-header"><div class="category-num">01</div><h3 class="category-title">Fan Faves</h3></div>
+          <div class="service-list">
+            <div class="service-item"><span class="service-name">Absolute Gloss Experience</span><span class="service-price">From $95</span></div>
+            <div class="service-item"><span class="service-name">Fusio Feel Good</span><span class="service-price">From $75</span></div>
+            <div class="service-item"><span class="service-name">Premiere Plus</span><span class="service-price">From $120</span></div>
+            <div class="service-item"><span class="service-name">Ladies Style Cut</span><span class="service-price">From $80</span></div>
+            <div class="service-item"><span class="service-name">Mens Cut</span><span class="service-price">From $50</span></div>
+            <div class="service-item"><span class="service-name">Regrowth Refresh</span><span class="service-price">From $85</span></div>
+          </div>
+        </div>
+        <div class="category-block" data-category="haircuts">
+          <div class="category-header"><div class="category-num">02</div><h3 class="category-title">Haircuts</h3></div>
+          <div class="service-list">
+            <div class="service-item"><span class="service-name">Deluxe Style Cut</span><span class="service-price">From $95</span></div>
+            <div class="service-item"><span class="service-name">Ladies Trim</span><span class="service-price">From $55</span></div>
+            <div class="service-item"><span class="service-name">Fringe Trim or Undercut Trim</span><span class="service-price">From $28</span></div>
+          </div>
+        </div>
+        <div class="category-block" data-category="kerastase">
+          <div class="category-header"><div class="category-num">03</div><h3 class="category-title">Kérastase Rituals</h3></div>
+          <div class="service-list">
+            <div class="service-item"><span class="service-name">Chroma Acidic High Shine Treatment</span><span class="service-price">From $70</span></div>
+            <div class="service-item"><span class="service-name">Chronologist Experience</span><span class="service-price">From $90</span></div>
+            <div class="service-item"><span class="service-name">K-Scan Consultation</span><span class="service-price">From $35</span></div>
+            <div class="service-item"><span class="service-name">Première Protocol</span><span class="service-price">From $100</span></div>
+            <div class="service-item"><span class="service-name">Fusio-Dose Ritual</span><span class="service-price">From $60</span></div>
+            <div class="service-item"><span class="service-name">Metal Detox</span><span class="service-price">From $75</span></div>
+            <div class="service-item"><span class="service-name">Metal Detox / Fusio Combo</span><span class="service-price">From $100</span></div>
+            <div class="service-item"><span class="service-name">Essential Ritual (Fusio-Dose) — With Mask</span><span class="service-price">From $80</span></div>
+            <div class="service-item"><span class="service-name">Intense Ritual (Fusio-Scrub &amp; Fusio-Dose)</span><span class="service-price">From $90</span></div>
+            <div class="service-item"><span class="service-name">Intense Ritual — With Mask</span><span class="service-price">From $105</span></div>
+          </div>
+        </div>
+        <div class="category-block" data-category="balayage">
+          <div class="category-header"><div class="category-num">04</div><h3 class="category-title">Balayage Packages</h3></div>
+          <div class="service-list">
+            <div class="service-item"><span class="service-name">Balayage Refresh</span><span class="service-price">From $195</span></div>
+            <div class="service-item"><span class="service-name">Balayage Touch Up</span><span class="service-price">From $160</span></div>
+            <div class="service-item"><span class="service-name">Ultimate Balayage</span><span class="service-price">From $295</span></div>
+          </div>
+        </div>
+        <div class="category-block" data-category="colour">
+          <div class="category-header"><div class="category-num">05</div><h3 class="category-title">Colour Packages</h3></div>
+          <div class="service-list">
+            <div class="service-item"><span class="service-name">Deluxe Demi Colour — Long Hair</span><span class="service-price">From $130</span></div>
+            <div class="service-item"><span class="service-name">Deluxe Demi Colour — Medium Hair</span><span class="service-price">From $100</span></div>
+            <div class="service-item"><span class="service-name">Regrowth Refresh</span><span class="service-price">From $85</span></div>
+            <div class="service-item"><span class="service-name">Semi Colour</span><span class="service-price">From $80</span></div>
+            <div class="service-item"><span class="service-name">Permanent Colour</span><span class="service-price">From $90</span></div>
+            <div class="service-item"><span class="service-name">Toner</span><span class="service-price">From $60</span></div>
+          </div>
+        </div>
+        <div class="category-block" data-category="blonde">
+          <div class="category-header"><div class="category-num">06</div><h3 class="category-title">Blonde Packages</h3></div>
+          <div class="service-list">
+            <div class="service-item"><span class="service-name">T-Section Foils — Short</span><span class="service-price">From $100</span></div>
+            <div class="service-item"><span class="service-name">T-Section / ¼ Head Foils — Long</span><span class="service-price">From $130</span></div>
+            <div class="service-item"><span class="service-name">Full Head — Short Regrowth</span><span class="service-price">From $185</span></div>
+            <div class="service-item"><span class="service-name">Full Head — Medium Regrowth</span><span class="service-price">From $215</span></div>
+            <div class="service-item"><span class="service-name">Half Head Highlights — Long Regrowth</span><span class="service-price">From $205</span></div>
+            <div class="service-item"><span class="service-name">Half Head Highlights — Medium Regrowth</span><span class="service-price">From $175</span></div>
+            <div class="service-item"><span class="service-name">Half Head Highlights — Short Regrowth</span><span class="service-price">From $150</span></div>
+            <div class="service-item"><span class="service-name">Foils — T-Section</span><span class="service-price">From $90</span></div>
+            <div class="service-item"><span class="service-name">Foils — Half Head</span><span class="service-price">From $155</span></div>
+            <div class="service-item"><span class="service-name">Foils — Full Head</span><span class="service-price">From $200</span></div>
+            <div class="service-item"><span class="service-name">Bleach Wash</span><span class="service-price">From $80</span></div>
+            <div class="service-item"><span class="service-name">Scalp Bleach — Regrowth</span><span class="service-price">From $95</span></div>
+            <div class="service-item"><span class="service-name">Extra Mix — Every 30ml</span><span class="service-price">$18</span></div>
+          </div>
+        </div>
+        <div class="category-block" data-category="mens">
+          <div class="category-header"><div class="category-num">07</div><h3 class="category-title">Mens Cuts</h3></div>
+          <div class="service-list">
+            <div class="service-item"><span class="service-name">Buzz Cut</span><span class="service-price">From $38</span></div>
+            <div class="service-item"><span class="service-name">Cut &amp; Beard Trim</span><span class="service-price">From $60</span></div>
+            <div class="service-item"><span class="service-name">Mens Style Cut</span><span class="service-price">From $52</span></div>
+            <div class="service-item"><span class="service-name">Cut &amp; Wash</span><span class="service-price">From $58</span></div>
+          </div>
+        </div>
+        <div class="category-block" data-category="beauty">
+          <div class="category-header"><div class="category-num">08</div><h3 class="category-title">Beauty</h3></div>
+          <div class="service-list">
+            <div class="service-item"><span class="service-name">Eyebrow Wax</span><span class="service-price">$25</span></div>
+            <div class="service-item"><span class="service-name">Eyebrow Tint</span><span class="service-price">$28</span></div>
+            <div class="service-item"><span class="service-name">Chin Wax</span><span class="service-price">$20</span></div>
+            <div class="service-item"><span class="service-name">Lip Wax</span><span class="service-price">$20</span></div>
+            <div class="service-item"><span class="service-name">Eyelash Tint</span><span class="service-price">$38</span></div>
+          </div>
+        </div>
+        <div class="category-block" data-category="kids">
+          <div class="category-header"><div class="category-num">09</div><h3 class="category-title">Kids Cuts</h3></div>
+          <div class="service-list">
+            <div class="service-item"><span class="service-name">Kids Cut (Ages 1–5)</span><span class="service-price">From $30</span></div>
+            <div class="service-item"><span class="service-name">Primary Boys Cut</span><span class="service-price">From $38</span></div>
+            <div class="service-item"><span class="service-name">Primary Girls Cut</span><span class="service-price">From $42</span></div>
+            <div class="service-item"><span class="service-name">High School Boys Cut</span><span class="service-price">From $48</span></div>
+            <div class="service-item"><span class="service-name">High School Girls Cut</span><span class="service-price">From $58</span></div>
+          </div>
+        </div>
+        <div class="category-block" data-category="other">
+          <div class="category-header"><div class="category-num">10</div><h3 class="category-title">Upstyling &amp; Finishing</h3></div>
+          <div class="service-list">
+            <div class="service-item"><span class="service-name">Upstyle</span><span class="service-price">From $90</span></div>
+            <div class="service-item"><span class="service-name">Straighten / Curl</span><span class="service-price">From $70</span></div>
+            <div class="service-item"><span class="service-name">Wash &amp; Blow Dry</span><span class="service-price">From $60</span></div>
+            <div class="service-item"><span class="service-name">Hair Wash</span><span class="service-price">From $28</span></div>
+            <div class="service-item"><span class="service-name">Hair Wash (Kids Cut)</span><span class="service-price">From $18</span></div>
+            <div class="service-item"><span class="service-name">Hair Wash with Dry Off</span><span class="service-price">From $48</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-note reveal-up">
+        <div class="note-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+        </div>
+        <p>Prices shown are starting rates in AUD. Final pricing is confirmed by your stylist based on hair length, thickness, and service complexity. Contact us for a personalised quote.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-strip">
+    <div class="container cta-strip-inner">
+      <h2>Ready to book?</h2>
+      <p>120A Eagle Street, Shop 1A, Longreach QLD · Tue–Fri 9am–5pm · Sat 9am–3pm</p>
+      <a href="https://www.fresha.com/en-GB/a/sage-hair-longreach-120a-eagle-street-pzvwkkog" target="_blank" class="btn-primary ripple-btn">Book on Fresha</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="logo.png" alt="Sage Hair" class="footer-logo"/>
+        <p class="footer-tagline">120A Eagle Street, Longreach QLD 4730</p>
+      </div>
+      <div class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="team.html">Team</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="services.html">Services</a>
+        <a href="index.html#contact">Book Now</a>
+      </div>
+      <p class="footer-copy">&copy; 2025 Sage Hair. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
